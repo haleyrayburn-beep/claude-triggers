@@ -1,0 +1,200 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dallas Early Morning Football Practice//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dallas Early Morning Football Practice
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:STANDARD
+DTSTART:19671029T020000
+RRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11
+TZNAME:CST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19870405T020000
+RRULE:FREQ=YEARLY;BYDAY=2SU;BYMONTH=3
+TZNAME:CDT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20260223T071500-football-practice-1@lulingeagles
+DTSTART;TZID=America/Chicago:20260223T071500
+DTEND;TZID=America/Chicago:20260223T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260225T071500-football-practice-2@lulingeagles
+DTSTART;TZID=America/Chicago:20260225T071500
+DTEND;TZID=America/Chicago:20260225T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260226T071500-football-practice-3@lulingeagles
+DTSTART;TZID=America/Chicago:20260226T071500
+DTEND;TZID=America/Chicago:20260226T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260302T071500-football-practice-4@lulingeagles
+DTSTART;TZID=America/Chicago:20260302T071500
+DTEND;TZID=America/Chicago:20260302T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260304T071500-football-practice-5@lulingeagles
+DTSTART;TZID=America/Chicago:20260304T071500
+DTEND;TZID=America/Chicago:20260304T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260305T071500-football-practice-6@lulingeagles
+DTSTART;TZID=America/Chicago:20260305T071500
+DTEND;TZID=America/Chicago:20260305T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260309T071500-football-practice-7@lulingeagles
+DTSTART;TZID=America/Chicago:20260309T071500
+DTEND;TZID=America/Chicago:20260309T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260311T071500-football-practice-8@lulingeagles
+DTSTART;TZID=America/Chicago:20260311T071500
+DTEND;TZID=America/Chicago:20260311T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260312T071500-football-practice-9@lulingeagles
+DTSTART;TZID=America/Chicago:20260312T071500
+DTEND;TZID=America/Chicago:20260312T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260325T071500-football-practice-10@lulingeagles
+DTSTART;TZID=America/Chicago:20260325T071500
+DTEND;TZID=America/Chicago:20260325T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260326T071500-football-practice-11@lulingeagles
+DTSTART;TZID=America/Chicago:20260326T071500
+DTEND;TZID=America/Chicago:20260326T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260330T071500-football-practice-12@lulingeagles
+DTSTART;TZID=America/Chicago:20260330T071500
+DTEND;TZID=America/Chicago:20260330T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260401T071500-football-practice-13@lulingeagles
+DTSTART;TZID=America/Chicago:20260401T071500
+DTEND;TZID=America/Chicago:20260401T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260402T071500-football-practice-14@lulingeagles
+DTSTART;TZID=America/Chicago:20260402T071500
+DTEND;TZID=America/Chicago:20260402T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260408T071500-football-practice-15@lulingeagles
+DTSTART;TZID=America/Chicago:20260408T071500
+DTEND;TZID=America/Chicago:20260408T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260413T071500-football-practice-16@lulingeagles
+DTSTART;TZID=America/Chicago:20260413T071500
+DTEND;TZID=America/Chicago:20260413T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260415T071500-football-practice-17@lulingeagles
+DTSTART;TZID=America/Chicago:20260415T071500
+DTEND;TZID=America/Chicago:20260415T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260420T071500-football-practice-18@lulingeagles
+DTSTART;TZID=America/Chicago:20260420T071500
+DTEND;TZID=America/Chicago:20260420T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260423T071500-football-practice-19@lulingeagles
+DTSTART;TZID=America/Chicago:20260423T071500
+DTEND;TZID=America/Chicago:20260423T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260427T071500-football-practice-20@lulingeagles
+DTSTART;TZID=America/Chicago:20260427T071500
+DTEND;TZID=America/Chicago:20260427T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260430T071500-football-practice-21@lulingeagles
+DTSTART;TZID=America/Chicago:20260430T071500
+DTEND;TZID=America/Chicago:20260430T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260504T071500-football-practice-22@lulingeagles
+DTSTART;TZID=America/Chicago:20260504T071500
+DTEND;TZID=America/Chicago:20260504T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260506T071500-football-practice-23@lulingeagles
+DTSTART;TZID=America/Chicago:20260506T071500
+DTEND;TZID=America/Chicago:20260506T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260507T071500-football-practice-24@lulingeagles
+DTSTART;TZID=America/Chicago:20260507T071500
+DTEND;TZID=America/Chicago:20260507T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+BEGIN:VEVENT
+UID:20260511T071500-football-practice-25@lulingeagles
+DTSTART;TZID=America/Chicago:20260511T071500
+DTEND;TZID=America/Chicago:20260511T090000
+SUMMARY:Dallas Early Morning Football Practice
+DESCRIPTION:Luling Eagle Football - Spring Schedule\n7:15 AM Start Time
+END:VEVENT
+END:VCALENDAR
